@@ -28,13 +28,13 @@ User need to first install the mobile app, register that app (by just scanning Q
 * Create following public pages in your liferay portal.
   * **Device Registration** - Place Device Registration Portlet on this page.
   * **Secure User Login** - Place Secure Login Portlet on this page.
-* Registration
+* **Registration**
    * You need to first provide Liferay credential. Next screen shows a QR code. You can register your mobile app by scanning this QR code. It basically stores following 3 things in your app.
        * **Email Address** (You can’t modify).
        * **Registration Key** (You can see last few characters of it).
        * **Host of your Liferay server** (In your Mobile App, you can update the host in case if it’s required).
 
-* Secure Login
+* **Secure Login**
   * Once registration is done, you can use your mobile app to securely login.
   * To make sure 2FA is implemented, system will first ask for credentials. You need to give your Liferay credentials.
   * Next screen shows QR code (for login) which you need to scan through your mobile app.
