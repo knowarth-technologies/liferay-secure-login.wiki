@@ -1,5 +1,5 @@
 # **SecureLogin**
-## A two-factor secure login (With Your Mobile device) component for Liferay 6.2/DXP platform
+## A two-factor secure login (With Your Mobile device) component for Liferay DXP platform
 
 Accessing any system with just single Password is an old way today. Single password authentication is not strong enough and hacker can steal it with multiple methods. One workaround is to create and remember complex passwords but then it’s not good idea and users are not willing enough to use it. This is the reason Two Factor Authentication (2FA) is becoming so essential today.
 
