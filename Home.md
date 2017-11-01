@@ -22,7 +22,7 @@ User need to first install the mobile app, register that app (by just scanning Q
 
 ### **Below are the steps to configure secure login with 2FA on Liferay platform.**
 
-* Copy the modules **Jars** file in deploy folder of Tomcat Application Server
+* Copy the modules **Jars** file in deploy folder of Tomcat Application Server [Download Jars](https://github.com/knowarth-technologies/liferay-secure-login/tree/master/jars)
 * Download the **.apk** file from this link and install on your android mobile. [Download App](https://github.com/knowarth-technologies/liferay-secure-login/tree/master/Android%20Mobile%20APK)  
 * Set the secure user pin on your mobile app.
 * Create following public pages in your liferay portal.
